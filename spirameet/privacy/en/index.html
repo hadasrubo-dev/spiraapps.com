@@ -8,9 +8,10 @@
 </head>
 <body>
 <!-- DRAFT 2026-11-17. Prepared without legal advice; not reviewed by a lawyer. Translation of /spirameet/privacy/ (Hebrew, which governs for users in Israel), 2026-11-18. Keep the two in step; the UPDATE WHEN comments are on the same paragraphs in both. Describes the iOS and Android apps and the trial proxy (SpeakSyncServer) as the code stood on 2026-11-17. -->
+<!-- Built by _src/build.py from _src/privacy/spirameet.en.html, _src/common.json and _src/apps.json; edit those, not this page. -->
 <h1>SpiraMeet Privacy Policy</h1>
-<p class="muted"><a href="/">SpiraApps</a> · <a href="/spirameet/privacy/">עברית</a> · <a href="/terms/">Terms of use</a></p>
-<p>Last updated: November 17, 2026</p>
+<p class="muted"><a href="/spirameet/terms/en/">Terms of use</a> · <a href="/spirameet/privacy/">עברית</a></p>
+<p>Last updated: November 28, 2026</p>
 <p class="muted">This is a translation of the Hebrew page. If the versions differ, the Hebrew version prevails for users in Israel.</p>
 
 <p>SpiraMeet records a meeting, transcribes it, tells the speakers apart and summarises it, on iPhone and Android. Setting names are given below in Hebrew, as they appear in the app. This page explains what stays on the phone and what is sent from it, where and why. There is no user account, no advertising and no tracking across apps or sites, and we don't sell data.</p>
@@ -47,8 +48,8 @@
 <h2>Trial allowance, device identifier and reports</h2>
 <p>To measure the trial allowance, every request carries a device identifier: a string derived (by SHA-256) from an identifier the system gives the app (on iPhone – the vendor identifier; on Android – the device identifier ANDROID_ID). It is not a phone number, an account or an advertising identifier. For each identifier the server stores: how much usage time was used (in total, by kind of action and by provider), the time of the first and last use, and whether the device was blocked or given a different allowance.</p>
 <p>At every launch the app sends our server a short report: the device identifier, the app version and system version, and the ״שם המכשיר״ (device name) if you typed one in Settings (optional; on Android also the install dates). If the app crashed, the crash's reason and its place in the code are sent at the next launch. This information is stored in the server's database until we delete it; we have not yet set a retention period. There is currently no switch that turns the reports off.</p>
-<p>The server is hosted by Render, outside Israel.</p>
-<!-- UPDATE WHEN: the owner confirms the Render region and the database host of speaksync-oc29.onrender.com. -->
+<p>Our server is hosted by Render, in Frankfurt, Germany; its database (the launch reports, crash reports and the trial allowance) is hosted by Neon, on Amazon Web Services in Frankfurt, Germany (EU) – both outside Israel.</p>
+<!-- 2026-11-28: speaksync-oc29 runs in Render Frankfurt, its database on Neon (AWS eu-central-1) since 2026-11-28 (databases.md). -->
 
 <h2>Permissions</h2>
 <p><strong>Microphone</strong> – to record the meeting, also while the screen is off. <strong>Speech recognition</strong> – for the live captions and the wake word. <strong>Calendar</strong> (optional) – to suggest the meeting's title; the title is included in the text sent for the summary. <strong>Location</strong> (optional) – to note where the meeting took place; on iPhone the coordinates are sent to Apple to get a place name. <strong>Camera</strong> (iPhone) – only to scan a document. <strong>Face ID</strong> – only if you turned on a lock for the app.</p>

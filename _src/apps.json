@@ -1,0 +1,335 @@
+{
+  "hafuchot": {
+    "name": {
+      "en": "HafuchOt",
+      "he": "״הפוך-אות״"
+    },
+    "primary": "he",
+    "privacy": {
+      "path": {
+        "he": "/hafuchot/privacy/",
+        "en": "/hafuchot/privacy/en/"
+      },
+      "title": {
+        "he": "הפוך-אות – מדיניות פרטיות",
+        "en": "HafuchOt Privacy Policy"
+      },
+      "h1": {
+        "he": "הפוך-אות – מדיניות פרטיות",
+        "en": "HafuchOt Privacy Policy"
+      },
+      "updated": {
+        "en": "November 28, 2026",
+        "he": "28 בנובמבר 2026"
+      },
+      "lang_note": "translation",
+      "changes": "standard",
+      "contact": "questions_requests"
+    },
+    "terms": {
+      "path": {
+        "he": "/hafuchot/terms/",
+        "en": "/hafuchot/terms/en/"
+      },
+      "clause": {
+        "en": "<strong>HafuchOt.</strong> Credits in HafuchOt are a game feature only. They have no monetary value, cannot be exchanged for money or goods or transferred, and may be changed, reset or lost, for example if the app is removed or the online service ends.",
+        "he": "<strong>הפוך-אות.</strong> הקרדיטים במשחק הם חלק מהמשחק בלבד. אין להם ערך כספי, אי אפשר להמיר אותם בכסף או בסחורה או להעביר אותם, והם עשויים להשתנות, להתאפס או לאבוד – למשל אם האפליקציה נמחקת או אם השירות המקוון מסתיים."
+      },
+      "children_extra": false
+    },
+    "email": "support@spiraapps.com",
+    "home": {
+      "en": [
+        "HafuchOt",
+        "/hafuchot/"
+      ],
+      "he": [
+        "הפוך-אות",
+        "/hafuchot/"
+      ]
+    },
+    "extras": {
+      "en": [],
+      "he": []
+    }
+  },
+  "oleolenavi": {
+    "name": {
+      "en": "OleOleNavi",
+      "he": "OleOleNavi"
+    },
+    "primary": "he",
+    "privacy": {
+      "path": {
+        "he": "/oleolenavi/privacy/",
+        "en": "/oleolenavi/privacy/en/"
+      },
+      "title": {
+        "he": "OleOleNavi – מדיניות פרטיות",
+        "en": "OleOleNavi Privacy Policy"
+      },
+      "h1": {
+        "he": "OleOleNavi – מדיניות פרטיות",
+        "en": "OleOleNavi Privacy Policy"
+      },
+      "updated": {
+        "he": "17 בנובמבר 2026",
+        "en": "November 17, 2026"
+      },
+      "lang_note": "translation",
+      "changes": "standard",
+      "contact": "questions_requests"
+    },
+    "terms": {
+      "path": {
+        "he": "/oleolenavi/terms/",
+        "en": "/oleolenavi/terms/en/"
+      },
+      "clause": {
+        "en": "<strong>OleOleNavi.</strong> OleOleNavi is an aid for recreational boating, not a certified navigation system and not safety equipment. Positions, directions, spoken guidance, wind and obstacle information and the other boat's position can be wrong, late or missing. Never rely on the app for safety at sea: keep a proper lookout, carry suitable charts, instruments and safety gear, and follow the rules and the skipper's judgement. The boat-to-boat sync depends on mobile coverage and our server and may stop at any time.",
+        "he": "<strong>OleOleNavi.</strong>‏ OleOleNavi היא כלי עזר לשיט פנאי. היא אינה מערכת ניווט מאושרת ואינה ציוד בטיחות. המיקום, הכיוונים, ההנחיות הקוליות, נתוני הרוח והמכשולים ומיקום הסירה השנייה עלולים להיות שגויים, מאוחרים או חסרים. אין להסתמך על האפליקציה לבטיחות בים: יש לשמור על תצפית, להצטייד במפות, במכשירים ובציוד בטיחות מתאימים, ולפעול לפי הכללים ולפי שיקול הדעת של הסקיפר. סנכרון הסירות תלוי בקליטה סלולרית ובשרת שלנו, ועלול להיפסק בכל רגע."
+      },
+      "children_extra": false
+    },
+    "email": "support@spiraapps.com",
+    "home": null,
+    "extras": {
+      "en": [],
+      "he": []
+    }
+  },
+  "spirameet": {
+    "name": {
+      "en": "SpiraMeet",
+      "he": "SpiraMeet (סיכום פגישות)"
+    },
+    "primary": "he",
+    "privacy": {
+      "path": {
+        "he": "/spirameet/privacy/",
+        "en": "/spirameet/privacy/en/"
+      },
+      "title": {
+        "he": "SpiraMeet – מדיניות פרטיות",
+        "en": "SpiraMeet Privacy Policy"
+      },
+      "h1": {
+        "he": "SpiraMeet (סיכום פגישות) – מדיניות פרטיות",
+        "en": "SpiraMeet Privacy Policy"
+      },
+      "updated": {
+        "en": "November 28, 2026",
+        "he": "28 בנובמבר 2026"
+      },
+      "lang_note": "translation",
+      "changes": "standard",
+      "contact": "questions_requests"
+    },
+    "terms": {
+      "path": {
+        "he": "/spirameet/terms/",
+        "en": "/spirameet/terms/en/"
+      },
+      "clause": {
+        "en": "<strong>SpiraMeet.</strong> You are responsible for having the right to record. Before recording other people, tell them and get whatever consent the law where you and they are requires; recording a conversation without permission is illegal in many places. You are also responsible for the documents you attach and for what you share. Transcripts, speaker labels, summaries, translations and the assistant's answers are produced by automatic systems and can be wrong, incomplete or invented: check anything important against the recording before relying on it.",
+        "he": "<strong>SpiraMeet (סיכום פגישות).</strong> האחריות לכך שמותר לכם להקליט היא שלכם. לפני שמקליטים אנשים אחרים יש להודיע להם ולקבל את ההסכמה שהדין דורש במקום שבו אתם והם נמצאים; הקלטת שיחה בלי רשות אסורה במקומות רבים ובנסיבות רבות. אתם אחראים גם למסמכים שאתם מצרפים ולמה שאתם משתפים. התמלול, זיהוי הדוברים, הסיכומים, התרגומים ותשובות העוזרת נוצרים במערכות אוטומטיות ועלולים להיות שגויים, חלקיים או מומצאים: כל דבר חשוב כדאי לבדוק מול ההקלטה לפני שמסתמכים עליו."
+      },
+      "children_extra": false
+    },
+    "email": "support@spiraapps.com",
+    "home": null,
+    "extras": {
+      "en": [],
+      "he": []
+    },
+    "server": {
+      "en": {
+        "db_contents": "the launch reports, crash reports and the trial allowance"
+      },
+      "he": {
+        "db_contents": "הדיווחים מהפתיחה, דוחות הקריסה ומכסת הניסיון"
+      }
+    }
+  },
+  "spiraspeak": {
+    "name": {
+      "en": "SpiraSpeak",
+      "he": "SpiraSpeak"
+    },
+    "primary": "he",
+    "privacy": {
+      "path": {
+        "he": "/spiraspeak/privacy/",
+        "en": "/spiraspeak/privacy/en/"
+      },
+      "title": {
+        "he": "SpiraSpeak – מדיניות פרטיות",
+        "en": "SpiraSpeak Privacy Policy"
+      },
+      "h1": {
+        "he": "SpiraSpeak – מדיניות פרטיות",
+        "en": "SpiraSpeak Privacy Policy"
+      },
+      "updated": {
+        "en": "November 28, 2026",
+        "he": "28 בנובמבר 2026"
+      },
+      "lang_note": "generic",
+      "changes": "trial",
+      "contact": "questions_requests"
+    },
+    "terms": {
+      "path": {
+        "he": "/spiraspeak/terms/",
+        "en": "/spiraspeak/terms/en/"
+      },
+      "clause": {
+        "en": "<strong>SpiraSpeak.</strong> SpiraSpeak is a practice tool for speech and voice. It is not a medical device, and it does not diagnose, treat, or replace a speech-language therapist, a doctor or any other professional. Its measurements, scores and feedback are estimates that depend on the device, the microphone, background noise and distance; don't rely on them for medical decisions. No improvement or result is promised. A therapist who uses the app with patients remains responsible for all clinical decisions, for what they tell their patients about the app, and for their own professional and confidentiality duties. If practice causes pain, lasting hoarseness, shortness of breath or dizziness, stop and consult a professional.",
+        "he": "<strong>SpiraSpeak.</strong>‏ SpiraSpeak היא כלי עזר לתרגול דיבור וקול. היא אינה מכשיר רפואי, אינה מאבחנת ואינה מטפלת, ואינה מחליפה קלינאי/ת תקשורת, רופא/ה או איש/אשת מקצוע אחר/ת. המדידות, הציונים והמשוב הם הערכה שתלויה במכשיר, במיקרופון, ברעשי הרקע ובמרחק; אין להסתמך עליהם להחלטות רפואיות. אין התחייבות לשיפור או לתוצאה כלשהי. מטפל/ת שמשתמש/ת באפליקציה עם מטופלים נשאר/ת אחראי/ת לכל ההחלטות הקליניות, למה שנמסר למטופלים על האפליקציה, ולחובות המקצועיות וחובות הסודיות שלו/שלה. אם התרגול גורם לכאב, לצרידות ממושכת, לקוצר נשימה או לסחרחורת – יש להפסיק ולפנות לגורם מקצועי."
+      },
+      "children_extra": true,
+      "pending_comment": "liability - section 6 here vs the in-app disclaimer, which excludes all direct and indirect damage (review B3); left unchanged on purpose. Also: "
+    },
+    "email": "support@spiraapps.com",
+    "home": null,
+    "extras": {
+      "en": [],
+      "he": []
+    },
+    "server": {
+      "en": {
+        "db_contents": "device rows, crash reports and the AI quota"
+      },
+      "he": {
+        "db_contents": "שורות המכשירים, דוחות הקריסה ומכסת ה-AI"
+      }
+    }
+  },
+  "sticlock": {
+    "name": {
+      "en": "SpiraClock",
+      "he": "SpiraClock"
+    },
+    "primary": "en",
+    "privacy": {
+      "path": {
+        "en": "/sticlock/privacy/",
+        "he": "/sticlock/privacy/he/"
+      },
+      "title": {
+        "en": "SpiraClock Privacy Policy",
+        "he": "SpiraClock – מדיניות פרטיות"
+      },
+      "h1": {
+        "en": "SpiraClock Privacy Policy",
+        "he": "SpiraClock – מדיניות פרטיות"
+      },
+      "updated": {
+        "en": "November 14, 2026",
+        "he": "14 בנובמבר 2026"
+      },
+      "lang_note": "generic",
+      "changes": "standard",
+      "contact": "questions"
+    },
+    "terms": {
+      "path": {
+        "en": "/sticlock/terms/",
+        "he": "/sticlock/terms/he/"
+      },
+      "clause": {
+        "en": "<strong>SpiraClock.</strong> An alarm or timer can fail to sound: the phone may be off, out of battery, silenced or in a focus mode, and the operating system may stop or delay the app. Don't rely on SpiraClock where missing an alarm could be dangerous or costly, such as medication, a flight or safety-critical work, without a backup.",
+        "he": "<strong>SpiraClock.</strong> שעון מעורר או טיימר עלולים שלא לצלצל: הטלפון יכול להיות כבוי, בלי סוללה, מושתק או במצב ריכוז, ומערכת ההפעלה יכולה לעצור או לעכב את האפליקציה. אל תסתמכו על SpiraClock לבדה כשהחמצת התראה עלולה להיות מסוכנת או יקרה – למשל נטילת תרופה, טיסה או עבודה שבטיחות תלויה בה – בלי גיבוי."
+      },
+      "children_extra": false
+    },
+    "email": "support@spiraapps.com",
+    "home": null,
+    "extras": {
+      "en": [
+        [
+          "Support",
+          "/sticlock/support/"
+        ]
+      ],
+      "he": [
+        [
+          "Support",
+          "/sticlock/support/"
+        ]
+      ]
+    }
+  },
+  "swingslam": {
+    "name": {
+      "en": "SwingSlam",
+      "he": "SwingSlam"
+    },
+    "primary": "en",
+    "privacy": {
+      "path": {
+        "en": "/swingslam/privacy/",
+        "he": "/swingslam/privacy/he/"
+      },
+      "title": {
+        "en": "SwingSlam Privacy Policy",
+        "he": "SwingSlam – מדיניות פרטיות"
+      },
+      "h1": {
+        "en": "SwingSlam Privacy Policy",
+        "he": "SwingSlam – מדיניות פרטיות"
+      },
+      "updated": {
+        "en": "November 30, 2026",
+        "he": "30 בנובמבר 2026"
+      },
+      "lang_note": "generic",
+      "changes": "standard",
+      "contact": "questions"
+    },
+    "terms": {
+      "path": {
+        "en": "/swingslam/terms/",
+        "he": "/swingslam/terms/he/"
+      },
+      "clause": {
+        "en": "<strong>SwingSlam.</strong> SwingSlam is a physical game: you swing your arm, sometimes with the phone in your hand. You play at your own risk. Read and follow the <a href=\"/swingslam/safety/\">Play safely</a> page before playing: clear enough space, keep people, pets and objects out of reach, hold the phone firmly with a secure wrist strap, fasten the watch, stop if you feel pain, dizziness or discomfort, and ask a doctor first if you have a condition that exercise could affect. The app is not a medical or fitness device; energy and heart-rate figures are the watch's estimates. As far as the law allows, we are not liable for injury, or for damage to a phone, watch, screen or anything else, that results from playing.",
+        "he": "<strong>SwingSlam.</strong>‏ SwingSlam הוא משחק גופני: מניפים את היד, לפעמים כשהטלפון בתוכה. המשחק הוא באחריותכם. לפני שמשחקים יש לקרוא את הדף <a href=\"/swingslam/safety/he/\">משחק בטוח</a> ולפעול לפיו: לפנות מספיק מקום; להרחיק אנשים, חיות וחפצים; לאחוז בטלפון היטב ולהשתמש ברצועת יד מאובטחת; להדק את השעון; להפסיק אם מופיעים כאב, סחרחורת או אי-נוחות; ולהתייעץ קודם עם רופא/ה אם יש מצב רפואי שפעילות גופנית עלולה להשפיע עליו. האפליקציה אינה מכשיר רפואי או מכשיר כושר; נתוני האנרגיה והדופק הם הערכות של השעון. ככל שהדין מתיר, איננו אחראים לפציעה, או לנזק לטלפון, לשעון, למסך או לכל דבר אחר, שנגרמו מהמשחק."
+      },
+      "children_extra": false
+    },
+    "email": "support@swingslam.com",
+    "home": {
+      "en": [
+        "SwingSlam",
+        "/swingslam/"
+      ],
+      "he": [
+        "SwingSlam",
+        "/swingslam/"
+      ]
+    },
+    "extras": {
+      "en": [
+        [
+          "Support",
+          "/swingslam/support/"
+        ],
+        [
+          "Play safely",
+          "/swingslam/safety/"
+        ]
+      ],
+      "he": [
+        [
+          "Support",
+          "/swingslam/support/"
+        ],
+        [
+          "משחק בטוח",
+          "/swingslam/safety/he/"
+        ]
+      ]
+    }
+  }
+}

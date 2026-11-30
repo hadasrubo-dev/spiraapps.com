@@ -1,0 +1,60 @@
+{
+  "en": {
+    "updated_label": "Last updated",
+    "terms_label": "Terms of use",
+    "privacy_label": "Privacy policy",
+    "lang_label": "עברית",
+    "lang_note": {
+      "translation": "This is a translation of the Hebrew page. If the versions differ, the Hebrew version prevails for users in Israel.",
+      "generic": "If the Hebrew and English versions differ, the Hebrew version prevails for users in Israel."
+    },
+    "changes_h": "Changes",
+    "contact_h": "Contact",
+    "changes": {
+      "standard": "If this policy changes, the new version will be posted on this page with a new date.",
+      "trial": "The app is in a trial stage and its behaviour changes. When something written here changes, we will update this page and the date at its top."
+    },
+    "contact": {
+      "questions_requests": "Questions and requests",
+      "questions": "Questions"
+    },
+    "terms_title": "{name} Terms of Use",
+    "terms_updated": "November 18, 2026",
+    "terms_intro": "These terms apply to {name} and to the online services and web pages that go with it. The same terms apply to every app published under the SpiraApps name, which is why they speak of \"the apps\". By installing or using the app you agree to them. If you don't agree, please don't use it.",
+    "children_extra": " SpiraSpeak is the exception in one respect: it can be used in speech therapy from age 3. For a child, a parent or guardian, or the therapist together with the parent, sets the app up, decides which features to turn on, and gives consent on the child's behalf.",
+    "privacy_sentence": "{name} has its own privacy page that says what it collects and sends: <a href=\"{privacy}\">{name} privacy policy</a>.",
+    "hosting": {
+      "server_db": "Our server is hosted by Render, in Frankfurt, Germany; its database ({db_contents}) is hosted by Neon, on Amazon Web Services in Frankfurt, Germany (EU) – both outside Israel.",
+      "server_db_plain": "Our server is hosted by Render, in Frankfurt, Germany, and its database by Neon, on Amazon Web Services in Frankfurt, Germany (EU) – both outside Israel."
+    }
+  },
+  "he": {
+    "updated_label": "עודכן לאחרונה",
+    "terms_label": "תנאי שימוש",
+    "privacy_label": "מדיניות פרטיות",
+    "lang_label": "English",
+    "lang_note": {
+      "translation": "אם יש הבדל בין הגרסה העברית לגרסה האנגלית, הגרסה העברית גוברת לגבי משתמשים בישראל.",
+      "generic": "אם יש הבדל בין הגרסה העברית לגרסה האנגלית, הגרסה העברית גוברת לגבי משתמשים בישראל."
+    },
+    "changes_h": "שינויים",
+    "contact_h": "יצירת קשר",
+    "changes": {
+      "standard": "אם המדיניות תשתנה, הגרסה החדשה תתפרסם בדף הזה עם תאריך חדש.",
+      "trial": "האפליקציה בשלב ניסיון וההתנהגות שלה משתנה. כשמשהו ממה שכתוב כאן ישתנה, נעדכן את הדף ואת התאריך שבראשו."
+    },
+    "contact": {
+      "questions_requests": "שאלות ובקשות",
+      "questions": "שאלות"
+    },
+    "terms_title": "{name} – תנאי שימוש",
+    "terms_updated": "18 בנובמבר 2026",
+    "terms_intro": "התנאים האלה חלים על האפליקציה {name} ועל השירותים המקוונים ודפי האינטרנט שנלווים אליה. אותם תנאים חלים על כל האפליקציות שמתפרסמות בשם SpiraApps, ולכן הם מדברים על ״האפליקציות״. התקנה או שימוש באפליקציה פירושם הסכמה לתנאים. מי שאינו מסכים – מתבקש לא להשתמש בה. התנאים כתובים בלשון רבים מטעמי נוחות ופונים לכל המגדרים.",
+    "children_extra": " SpiraSpeak יוצאת מהכלל בעניין אחד: אפשר להשתמש בה בטיפול בדיבור כבר מגיל 3. כשמדובר בילד/ה, הורה או אפוטרופוס – או המטפל/ת יחד עם ההורה – הוא שמתקין ומגדיר את האפליקציה, מחליט אילו תכונות להפעיל, ונותן את ההסכמה בשם הילד/ה.",
+    "privacy_sentence": "דף הפרטיות של {name} מפרט מה האפליקציה אוספת ושולחת: <a href=\"{privacy}\">מדיניות הפרטיות של {name}</a>.",
+    "hosting": {
+      "server_db": "השרת שלנו מתארח אצל Render בפרנקפורט שבגרמניה, ומסד הנתונים שלו ({db_contents}) מתארח אצל Neon, על שרתי Amazon Web Services בפרנקפורט שבגרמניה (האיחוד האירופי) – שניהם מחוץ לישראל.",
+      "server_db_plain": "השרת שלנו מתארח אצל Render בפרנקפורט שבגרמניה, ומסד הנתונים שלו אצל Neon, על שרתי Amazon Web Services בפרנקפורט שבגרמניה (האיחוד האירופי) – שניהם מחוץ לישראל."
+    }
+  }
+}
