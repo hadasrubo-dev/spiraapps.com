@@ -8,9 +8,10 @@
 </head>
 <body>
 <!-- DRAFT 2026-11-17. Prepared without legal advice; not reviewed by a lawyer. Describes the iOS app (1.45), the Android app (0.1) and server/ as the code stood on this date. -->
+<!-- Built by _src/build.py from _src/privacy/hafuchot.he.html, _src/common.json and _src/apps.json; edit those, not this page. -->
 <h1>הפוך-אות – מדיניות פרטיות</h1>
-<p class="muted"><a href="/">SpiraApps</a> · <a href="/hafuchot/privacy/en/">English</a> · <a href="/terms/he/">תנאי שימוש</a></p>
-<p>עודכן לאחרונה: 17 בנובמבר 2026</p>
+<p class="muted"><a href="/hafuchot/">הפוך-אות</a> · <a href="/hafuchot/terms/">תנאי שימוש</a> · <a href="/hafuchot/privacy/en/">English</a></p>
+<p>עודכן לאחרונה: 28 בנובמבר 2026</p>
 <p class="muted">אם יש הבדל בין הגרסה העברית לגרסה האנגלית, הגרסה העברית גוברת לגבי משתמשים בישראל.</p>
 
 <p>״הפוך-אות״ (HafuchOt) הוא משחק מילים לאייפון ולאנדרואיד. הדף הזה מסביר מה קורה למידע שלכם כשאתם משחקים. אין במשחק חשבון משתמש, אין פרסומות, אין כלי ניתוח של חברות אחרות ואין מעקב בין אפליקציות או אתרים. לא נמכר בו דבר, ואיננו מוכרים מידע.</p>
@@ -32,8 +33,8 @@
 <p>באייפון, חיפוש שחקן קרוב נעשה ברשת המקומית (Bonjour) ומציג לטלפונים קרובים את שם המכשיר שלכם כפי שהוגדר בטלפון; המצלמה משמשת רק לסריקת קוד QR של חדר, ושום תמונה אינה נשמרת.</p>
 
 <h2>מה נשמר בשרת, היכן ולכמה זמן</h2>
-<!-- UPDATE WHEN: the owner confirms the current database (server/RENDER.md says a free Render PostgreSQL in Frankfurt that expired 2026-10-26) and the web service's region; and when the TEMP req.ip log in server/server.js:75-85 is removed. Without DATABASE_URL the same rows live in memory and are lost at restart. -->
-<p>לכל מזהה מכשיר נשמרים: הכינוי, הפלטפורמה והגרסאות, יתרת הקרדיטים ומספרי המשחקים, מועד הביקור הראשון והאחרון, המתנות שניתנו, והזוגות כאמור. אנחנו יכולים לשנות כינוי לא הולם, לחסום מכשיר ולשלוח הודעה למכשיר. השרת ומסד הנתונים מתארחים אצל Render. המידע נשמר כל עוד השירות פועל או עד שתבקשו למחוק אותו; לא קבענו תקופת שמירה.</p>
+<!-- 2026-12-01: hafuchot-server runs in Render Frankfurt; its database moved to Neon (AWS eu-central-1) on 2026-12-01 (databases.md). UPDATE WHEN: the TEMP req.ip log in server/server.js:75-85 is removed. Without DATABASE_URL the same rows live in memory and are lost at restart. -->
+<p>לכל מזהה מכשיר נשמרים: הכינוי, הפלטפורמה והגרסאות, יתרת הקרדיטים ומספרי המשחקים, מועד הביקור הראשון והאחרון, המתנות שניתנו, והזוגות כאמור. אנחנו יכולים לשנות כינוי לא הולם, לחסום מכשיר ולשלוח הודעה למכשיר. השרת שלנו מתארח אצל Render בפרנקפורט שבגרמניה, ומסד הנתונים שלו אצל Neon, על שרתי Amazon Web Services בפרנקפורט שבגרמניה (האיחוד האירופי) – שניהם מחוץ לישראל. המידע נשמר כל עוד השירות פועל או עד שתבקשו למחוק אותו; לא קבענו תקופת שמירה.</p>
 <p>כמו כל שרת באינטרנט, השרת שלנו רואה את כתובת ה-IP של המכשיר. היא משמשת להגבלת שימוש לרעה (יותר מדי חדרים מכתובת אחת), אינה נשמרת במסד הנתונים, ועשויה להופיע לזמן קצר ביומני התפעול של השרת ושל ספקית האירוח.</p>
 
 <h2>ילדים</h2>

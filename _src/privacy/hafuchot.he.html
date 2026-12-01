@@ -20,7 +20,7 @@
 <p>באייפון, חיפוש שחקן קרוב נעשה ברשת המקומית (Bonjour) ומציג לטלפונים קרובים את שם המכשיר שלכם כפי שהוגדר בטלפון; המצלמה משמשת רק לסריקת קוד QR של חדר, ושום תמונה אינה נשמרת.</p>
 
 <h2>מה נשמר בשרת, היכן ולכמה זמן</h2>
-<!-- 2026-11-28: hafuchot-server runs in Render Frankfurt; its database moves to Neon (AWS eu-central-1) - PUBLISH ONLY AFTER that move is done (databases.md). UPDATE WHEN: the TEMP req.ip log in server/server.js:75-85 is removed. Without DATABASE_URL the same rows live in memory and are lost at restart. -->
+<!-- 2026-12-01: hafuchot-server runs in Render Frankfurt; its database moved to Neon (AWS eu-central-1) on 2026-12-01 (databases.md). UPDATE WHEN: the TEMP req.ip log in server/server.js:75-85 is removed. Without DATABASE_URL the same rows live in memory and are lost at restart. -->
 <p>לכל מזהה מכשיר נשמרים: הכינוי, הפלטפורמה והגרסאות, יתרת הקרדיטים ומספרי המשחקים, מועד הביקור הראשון והאחרון, המתנות שניתנו, והזוגות כאמור. אנחנו יכולים לשנות כינוי לא הולם, לחסום מכשיר ולשלוח הודעה למכשיר. {{hosting:server_db_plain}} המידע נשמר כל עוד השירות פועל או עד שתבקשו למחוק אותו; לא קבענו תקופת שמירה.</p>
 <p>כמו כל שרת באינטרנט, השרת שלנו רואה את כתובת ה-IP של המכשיר. היא משמשת להגבלת שימוש לרעה (יותר מדי חדרים מכתובת אחת), אינה נשמרת במסד הנתונים, ועשויה להופיע לזמן קצר ביומני התפעול של השרת ושל ספקית האירוח.</p>
 

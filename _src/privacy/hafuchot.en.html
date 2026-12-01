@@ -20,7 +20,7 @@
 <p>On iPhone, finding a player close by is done over the local network (Bonjour) and shows nearby phones your device's name as set on the phone; the camera is used only to scan a room's QR code, and no picture is kept.</p>
 
 <h2>What is kept on the server, where and for how long</h2>
-<!-- 2026-11-28: hafuchot-server runs in Render Frankfurt; its database moves to Neon (AWS eu-central-1) - PUBLISH ONLY AFTER that move is done (databases.md). UPDATE WHEN: the TEMP req.ip log in server/server.js:75-85 is removed. Without DATABASE_URL the same rows live in memory and are lost at restart. -->
+<!-- 2026-12-01: hafuchot-server runs in Render Frankfurt; its database moved to Neon (AWS eu-central-1) on 2026-12-01 (databases.md). UPDATE WHEN: the TEMP req.ip log in server/server.js:75-85 is removed. Without DATABASE_URL the same rows live in memory and are lost at restart. -->
 <p>For each device identifier we keep: the nickname, the platform and versions, the credit balance and game counts, the time of the first and last visit, the gifts given, and the pairs as described above. We can change an unsuitable nickname, block a device and send a message to a device. {{hosting:server_db_plain}} The data is kept as long as the service runs or until you ask us to delete it; we have not set a retention period.</p>
 <p>Like any internet server, ours sees the device's IP address. It is used to limit abuse (too many rooms from one address), is not stored in the database, and may appear briefly in the operations logs of the server and of the hosting provider.</p>
 

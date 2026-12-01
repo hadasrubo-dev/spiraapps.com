@@ -8,9 +8,10 @@
 </head>
 <body>
 <!-- DRAFT 2026-11-17. Prepared without legal advice; not reviewed by a lawyer. Translation of /hafuchot/privacy/ (Hebrew, which governs for users in Israel), 2026-11-18. Keep the two in step; the UPDATE WHEN comments are on the same paragraphs in both. Describes the iOS app (1.45), the Android app (0.1) and server/ as the code stood on 2026-11-17. -->
+<!-- Built by _src/build.py from _src/privacy/hafuchot.en.html, _src/common.json and _src/apps.json; edit those, not this page. -->
 <h1>HafuchOt Privacy Policy</h1>
-<p class="muted"><a href="/">SpiraApps</a> · <a href="/hafuchot/privacy/">עברית</a> · <a href="/terms/">Terms of use</a></p>
-<p>Last updated: November 17, 2026</p>
+<p class="muted"><a href="/hafuchot/">HafuchOt</a> · <a href="/hafuchot/terms/en/">Terms of use</a> · <a href="/hafuchot/privacy/">עברית</a></p>
+<p>Last updated: November 28, 2026</p>
 <p class="muted">This is a translation of the Hebrew page. If the versions differ, the Hebrew version prevails for users in Israel.</p>
 
 <p>HafuchOt (״הפוך-אות״) is a word game for iPhone and Android. This page explains what happens to your data when you play. The game has no user account, no advertising, no other companies' analytics tools and no tracking across apps or sites. Nothing is sold in it, and we don't sell data.</p>
@@ -32,8 +33,8 @@
 <p>On iPhone, finding a player close by is done over the local network (Bonjour) and shows nearby phones your device's name as set on the phone; the camera is used only to scan a room's QR code, and no picture is kept.</p>
 
 <h2>What is kept on the server, where and for how long</h2>
-<!-- UPDATE WHEN: the owner confirms the current database (server/RENDER.md says a free Render PostgreSQL in Frankfurt that expired 2026-10-26) and the web service's region; and when the TEMP req.ip log in server/server.js:75-85 is removed. Without DATABASE_URL the same rows live in memory and are lost at restart. -->
-<p>For each device identifier we keep: the nickname, the platform and versions, the credit balance and game counts, the time of the first and last visit, the gifts given, and the pairs as described above. We can change an unsuitable nickname, block a device and send a message to a device. The server and the database are hosted by Render. The data is kept as long as the service runs or until you ask us to delete it; we have not set a retention period.</p>
+<!-- 2026-12-01: hafuchot-server runs in Render Frankfurt; its database moved to Neon (AWS eu-central-1) on 2026-12-01 (databases.md). UPDATE WHEN: the TEMP req.ip log in server/server.js:75-85 is removed. Without DATABASE_URL the same rows live in memory and are lost at restart. -->
+<p>For each device identifier we keep: the nickname, the platform and versions, the credit balance and game counts, the time of the first and last visit, the gifts given, and the pairs as described above. We can change an unsuitable nickname, block a device and send a message to a device. Our server is hosted by Render, in Frankfurt, Germany, and its database by Neon, on Amazon Web Services in Frankfurt, Germany (EU) – both outside Israel. The data is kept as long as the service runs or until you ask us to delete it; we have not set a retention period.</p>
 <p>Like any internet server, ours sees the device's IP address. It is used to limit abuse (too many rooms from one address), is not stored in the database, and may appear briefly in the operations logs of the server and of the hosting provider.</p>
 
 <h2>Children</h2>
