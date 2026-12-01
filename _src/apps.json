@@ -171,8 +171,8 @@
         "en": "SpiraSpeak Privacy Policy"
       },
       "updated": {
-        "en": "November 28, 2026",
-        "he": "28 בנובמבר 2026"
+        "en": "December 1, 2026",
+        "he": "1 בדצמבר 2026"
       },
       "lang_note": "generic",
       "changes": "trial",
@@ -198,10 +198,10 @@
     },
     "server": {
       "en": {
-        "db_contents": "device rows, crash reports and the AI quota"
+        "db_contents": "device rows, crash reports, the AI quota, room-key hashes and the test builds' practice rounds"
       },
       "he": {
-        "db_contents": "שורות המכשירים, דוחות הקריסה ומכסת ה-AI"
+        "db_contents": "שורות המכשירים, דוחות הקריסה, מכסת ה-AI, הגיבובים של מפתחות החדרים וסבבי התרגול מגרסאות הבדיקה"
       }
     }
   },
