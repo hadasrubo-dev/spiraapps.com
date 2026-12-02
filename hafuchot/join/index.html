@@ -41,11 +41,18 @@
   } else {
     document.getElementById('code').textContent = code;
     var android = /android/i.test(navigator.userAgent);
+    // Android: without the app, the intent falls back to this same page (not to a Play listing that
+    // testers cannot open), so the code and the steps stay on screen.
+    var back = location.origin + location.pathname + '?code=' + encodeURIComponent(code) + '&tried=1';
     open.href = android
-      ? 'intent://join/' + code + '#Intent;scheme=hafuchot;package=com.hafuchot.app;end'
+      ? 'intent://join/' + code + '#Intent;scheme=hafuchot;package=com.hafuchot.app;S.browser_fallback_url=' + encodeURIComponent(back) + ';end'
       : 'hafuchot://join/' + code;
-    // Try once by itself; the button stays for when the browser asks for a tap first.
-    setTimeout(function () { location.href = open.href; }, 300);
+    // Try once by itself on Android only: on an iPhone without the app, Safari answers a custom scheme
+    // with an "address is invalid" alert, so there the button waits for a tap. (With the app installed,
+    // iOS opens it from the universal link before this page loads at all.)
+    if (android && !/[?&]tried=1/.test(location.search)) {
+      setTimeout(function () { location.href = open.href; }, 300);
+    }
   }
 </script>
 </body>
