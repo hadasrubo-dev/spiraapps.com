@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>חיבור למטפל/ת – SpiraSpeak</title>
+<link rel="stylesheet" href="/style.css">
+<style>
+  .code { font: bold 2.4em ui-monospace, Menlo, monospace; letter-spacing: .12em; margin: .3em 0; direction: ltr; }
+  .open { display: inline-block; padding: .8em 1.6em; border-radius: 12px; background: #1f6fb2; color: #fff;
+          font-size: 1.25em; font-weight: bold; text-decoration: none; margin: .6em 0; }
+  .center { text-align: center; }
+</style>
+</head>
+<body>
+<!-- SpiraSpeak's pairing join link (the app's JoinLink, MySpeak docs/invites-and-join-link-plan-2026-12-02.md):
+     ?code=<the 8-digit pairing code>. A phone with the app opens it in the app (universal link / Android app link);
+     otherwise this page's button opens spiraspeak://join/<code>. The app still shows who asks and waits for a yes.
+     Without the app: where to get it, and the digits to type in. Loads nothing from other sites. -->
+<div class="center">
+<h1>חיבור למטפל/ת ב-SpiraSpeak</h1>
+<p>קוד החיבור:</p>
+<div class="code" id="code">—</div>
+<a class="open" id="open" href="#">פתיחה באפליקציה</a>
+<p class="muted" id="hint">האפליקציה תשאל אם לחבר, ותחכה לאישור שלך.</p>
+</div>
+
+<h2>אין לך את האפליקציה?</h2>
+<p>iPhone: בקרוב ב‑App Store (בינתיים דרך TestFlight, בהזמנה).</p>
+<p>Android: בקרוב ב‑Google Play.</p>
+<p>אחרי ההתקנה אפשר לפתוח שוב את הקישור, או להקליד את 8 הספרות באפליקציה: «פגישה עם המטפל» ← «שיתוף עם מטפל» ← «חיבור מטפל/ת או מסך».</p>
+<p class="muted">הקוד בתוקף 10 דקות ולשימוש אחד.</p>
+<p class="muted"><a href="/spiraspeak/privacy/">פרטיות</a></p>
+
+<script>
+  var raw = new URLSearchParams(location.search).get('code') || '';
+  var code = /^\d{8}$/.test(raw) ? raw : '';
+  var open = document.getElementById('open');
+  if (!code) {
+    document.getElementById('code').textContent = '?';
+    document.getElementById('hint').textContent = 'בקישור הזה אין קוד חיבור.';
+    open.style.display = 'none';
+  } else {
+    document.getElementById('code').textContent = code.slice(0, 4) + ' ' + code.slice(4);
+    var android = /android/i.test(navigator.userAgent);
+    open.href = android
+      ? 'intent://join/' + code + '#Intent;scheme=spiraspeak;package=com.spiraapps.spiraspeak;end'
+      : 'spiraspeak://join/' + code;
+    setTimeout(function () { location.href = open.href; }, 300);
+  }
+</script>
+</body>
+</html>

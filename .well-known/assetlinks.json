@@ -12,5 +12,19 @@
         "20:B2:70:D9:F5:8C:13:14:81:AF:20:19:13:24:B3:4E:3F:B9:9C:EC:57:B6:60:67:99:74:EB:E6:B1:7A:20:3B"
       ]
     }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.spiraapps.spiraspeak",
+      "sha256_cert_fingerprints": [
+        "AD:F9:21:44:D1:B3:49:BC:1C:94:EF:27:BC:A1:FA:3D:1B:BF:D3:F4:93:67:09:65:EE:53:EE:DA:36:C1:FB:13",
+        "55:00:04:95:FF:1C:23:71:4D:72:F0:28:C8:CF:1D:BA:29:68:00:DC:12:7E:AB:2A:BA:7A:E3:AB:27:78:4D:17",
+        "20:B2:70:D9:F5:8C:13:14:81:AF:20:19:13:24:B3:4E:3F:B9:9C:EC:57:B6:60:67:99:74:EB:E6:B1:7A:20:3B"
+      ]
+    }
   }
 ]
