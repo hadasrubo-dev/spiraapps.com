@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appIDs": ["7SR72T682T.Hadas.HafuchOt"],
+        "appID": "7SR72T682T.Hadas.HafuchOt",
+        "components": [{ "/": "/hafuchot/join/*" }],
+        "paths": ["/hafuchot/join/*"]
+      }
+    ]
+  }
+}

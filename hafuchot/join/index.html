@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>הצטרפו למשחק – הפוך-אות</title>
+<link rel="stylesheet" href="/style.css">
+<style>
+  .code { font: bold 2.6em ui-monospace, Menlo, monospace; letter-spacing: .12em; margin: .3em 0; direction: ltr; }
+  .open { display: inline-block; padding: .8em 1.6em; border-radius: 12px; background: #2e7d32; color: #fff;
+          font-size: 1.25em; font-weight: bold; text-decoration: none; margin: .6em 0; }
+  .center { text-align: center; }
+</style>
+</head>
+<body>
+<!-- A HafuchOt online game's join link (the app's JoinLink): ?code=<game code>. A phone with the app
+     opens it straight in the app (universal link / Android app link); otherwise this page's button
+     opens hafuchot://join/<code>. Without the app: where to get it, and the code to type in. -->
+<div class="center">
+<h1>הוזמנתם למשחק הפוך-אות</h1>
+<p>קוד המשחק:</p>
+<div class="code" id="code">—</div>
+<a class="open" id="open" href="#">פתחו את המשחק</a>
+<p class="muted" id="hint">המשחק ייפתח באפליקציה ויצטרף לבד.</p>
+</div>
+
+<h2>אין לכם את האפליקציה?</h2>
+<p>iPhone: בקרוב ב‑App Store (בינתיים דרך TestFlight, בהזמנה).</p>
+<p>Android: בקרוב ב‑Google Play.</p>
+<p>אחרי ההתקנה פתחו שוב את הקישור, או הקלידו את הקוד במסך "מרובה משתתפים".</p>
+<p class="muted"><a href="/hafuchot/">על הפוך-אות</a></p>
+
+<script>
+  var raw = new URLSearchParams(location.search).get('code') || '';
+  var code = raw.toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 12);
+  var open = document.getElementById('open');
+  if (!code) {
+    document.getElementById('code').textContent = '?';
+    document.getElementById('hint').textContent = 'בקישור הזה אין קוד משחק.';
+    open.style.display = 'none';
+  } else {
+    document.getElementById('code').textContent = code;
+    var android = /android/i.test(navigator.userAgent);
+    open.href = android
+      ? 'intent://join/' + code + '#Intent;scheme=hafuchot;package=com.hafuchot.app;end'
+      : 'hafuchot://join/' + code;
+    // Try once by itself; the button stays for when the browser asks for a tap first.
+    setTimeout(function () { location.href = open.href; }, 300);
+  }
+</script>
+</body>
+</html>
