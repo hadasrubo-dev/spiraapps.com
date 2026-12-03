@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>הצטרפות לחדר – OleOleNavi</title>
+<link rel="stylesheet" href="/style.css">
+<style>
+  .code { font: bold 2.6em ui-monospace, Menlo, monospace; letter-spacing: .12em; margin: .3em 0; direction: ltr; }
+  .open { display: inline-block; padding: .8em 1.6em; border-radius: 12px; background: #1565c0; color: #fff;
+          font-size: 1.25em; font-weight: bold; text-decoration: none; margin: .6em 0; }
+  .center { text-align: center; }
+</style>
+</head>
+<body>
+<!-- OleOleNavi's two-boat join link (the app's JoinLink, OleOleNavi docs/recent-boats-and-join-link-plan-2026-12-02.md
+     §3.5): ?code=<6-digit room code>[&role=boat1|boat2], role = the role the opener takes (the app's default: boat2).
+     A phone with the app opens it in the app (universal link / Android app link); otherwise this page's button opens
+     oleolenavi://join/<code>?role=<role>. Without the app: where to get it, and the code to type in.
+     Loads nothing from other sites. -->
+<div class="center">
+<h1>הוזמנתם להפליג יחד ב-OleOleNavi</h1>
+<p>קוד החדר:</p>
+<div class="code" id="code" aria-live="polite">—</div>
+<p id="role"></p>
+<a class="open" id="open" href="#">פתיחה באפליקציה</a>
+<p class="muted" id="hint">האפליקציה תתחבר לחדר הזה בעצמה.</p>
+</div>
+
+<h2>אין לכם את האפליקציה?</h2>
+<p>iPhone: בקרוב ב‑App Store (בינתיים דרך TestFlight, בהזמנה).</p>
+<p>Android: בקרוב ב‑Google Play (בינתיים בבדיקה פנימית, בהזמנה).</p>
+<p>אחרי ההתקנה אפשר לפתוח שוב את הקישור, או להקליד את 6 הספרות בהגדרות הסנכרון ולבחור את מספר הסירה.</p>
+<p class="muted">מי שיש לו את הקישור או את הקוד יכול להצטרף לחדר ולראות את מיקום הסירות. לשתף רק עם מי שמפליג אתכם.</p>
+<p class="muted"><a href="/oleolenavi/privacy/">פרטיות</a></p>
+
+<script>
+  var params = new URLSearchParams(location.search);
+  var raw = params.get('code') || '';
+  var code = /^\d{6}$/.test(raw) ? raw : '';
+  var roleRaw = params.get('role') || '';
+  var role = roleRaw === 'boat1' || roleRaw === 'boat2' ? roleRaw : '';
+  var open = document.getElementById('open');
+  if (!code) {
+    document.getElementById('code').textContent = '?';
+    document.getElementById('hint').textContent = 'בקישור הזה אין קוד חדר תקין.';
+    open.style.display = 'none';
+  } else {
+    var codeEl = document.getElementById('code');
+    codeEl.textContent = code.slice(0, 3) + ' ' + code.slice(3);
+    codeEl.setAttribute('aria-label', code.split('').join(' '));
+    var n = role === 'boat1' ? '1' : '2';
+    document.getElementById('role').textContent = 'תצטרפו כסירה ' + n + '.';
+    var query = role ? '?role=' + role : '';
+    var android = /android/i.test(navigator.userAgent);
+    // Android: without the app, the intent falls back to this same page (not to a Play listing that
+    // testers cannot open), so the code and the steps stay on screen.
+    var back = location.origin + location.pathname + '?code=' + code + (role ? '&role=' + role : '') + '&tried=1';
+    open.href = android
+      ? 'intent://join/' + code + query + '#Intent;scheme=oleolenavi;package=com.oleolenavi.boat2;S.browser_fallback_url=' + encodeURIComponent(back) + ';end'
+      : 'oleolenavi://join/' + code + query;
+    // Try once by itself on Android only: on an iPhone without the app, Safari answers a custom scheme
+    // with an "address is invalid" alert, so there the button waits for a tap. (With the app installed,
+    // iOS opens it from the universal link before this page loads at all.)
+    if (android && !params.has('tried')) {
+      setTimeout(function () { location.href = open.href; }, 300);
+    }
+  }
+</script>
+</body>
+</html>

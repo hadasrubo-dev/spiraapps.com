@@ -1,5 +1,4 @@
 # GitHub Pages (Jekyll) skips dot-folders unless listed here. .well-known holds the files that let
-# HafuchOt's join links (/hafuchot/join/) open the app directly: apple-app-site-association (iPhone)
-# and assetlinks.json (Android; fingerprints of the release key and the Mac's debug key — add the
-# Play app-signing key's once the app is on Google Play).
+# the apps' join links (/hafuchot/join/, /spiraspeak/join/, /oleolenavi/join/) open the app directly: apple-app-site-association (iPhone)
+# and assetlinks.json (Android; per app the Play app-signing, release/upload and the Mac's debug key fingerprints).
 include: [".well-known"]

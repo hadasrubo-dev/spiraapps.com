@@ -29,6 +29,20 @@
         "paths": [
           "/spiraspeak/join/*"
         ]
+      },
+      {
+        "appIDs": [
+          "7SR72T682T.Hadas.OleOleNavi"
+        ],
+        "appID": "7SR72T682T.Hadas.OleOleNavi",
+        "components": [
+          {
+            "/": "/oleolenavi/join/*"
+          }
+        ],
+        "paths": [
+          "/oleolenavi/join/*"
+        ]
       }
     ]
   }

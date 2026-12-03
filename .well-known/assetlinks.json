@@ -26,5 +26,19 @@
         "20:B2:70:D9:F5:8C:13:14:81:AF:20:19:13:24:B3:4E:3F:B9:9C:EC:57:B6:60:67:99:74:EB:E6:B1:7A:20:3B"
       ]
     }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.oleolenavi.boat2",
+      "sha256_cert_fingerprints": [
+        "A8:4A:DB:09:C5:59:62:5B:0B:24:D5:30:A2:8E:37:2E:07:0A:83:AD:10:B2:4D:69:7E:49:8E:D8:CB:45:AF:59",
+        "1E:F4:1D:E5:B3:61:D5:83:E4:AC:BB:20:83:11:BE:B7:DB:2F:3E:87:71:F5:E8:47:78:D5:FD:AE:49:C4:76:BF",
+        "20:B2:70:D9:F5:8C:13:14:81:AF:20:19:13:24:B3:4E:3F:B9:9C:EC:57:B6:60:67:99:74:EB:E6:B1:7A:20:3B"
+      ]
+    }
   }
 ]
