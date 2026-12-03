@@ -37,10 +37,14 @@
         "appID": "7SR72T682T.Hadas.OleOleNavi",
         "components": [
           {
+            "/": "/oleolenavi/join"
+          },
+          {
             "/": "/oleolenavi/join/*"
           }
         ],
         "paths": [
+          "/oleolenavi/join",
           "/oleolenavi/join/*"
         ]
       }
